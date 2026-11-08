@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="brand/readme/header-dark.png">
+  <img src="brand/readme/header-light.png" alt="Personal Wiki: Asking my own notes questions, with no internet.">
+</picture>
+
 # Personal Wiki CLI: local Gemma + RAG (MBA 290T, Assignment 4)
 
 A command-line personal study wiki that runs **fully offline** on my laptop. Local Gemma
@@ -268,3 +273,7 @@ demo/        offline demo checklist and script
 
 Attribution: the two Wikipedia extracts in `vault/raw/`, and the notes derived from them, are text by Wikipedia
 contributors under CC BY-SA 4.0.
+
+---
+
+<p align="center"><a href="https://chaekim.vercel.app"><img src="brand/readme/seal.svg" width="10" height="10" alt=""> <sub>a Chae Kim build</sub></a></p>
